@@ -1,0 +1,37 @@
+[
+    {
+      "trade_id": "FXFWD_001",
+      "product": "FX Forward",
+      "currency_pair": "USDINR",
+      "spot": 83.25,
+      "domestic_rate": 0.065,
+      "foreign_rate": 0.052,
+      "maturity": 1.0,
+      "notional": 1000000
+    },
+    {
+      "trade_id": "FXOPT_001",
+      "product": "FX Vanilla Option",
+      "currency_pair": "EURUSD",
+      "spot": 1.085,
+      "strike": 1.10,
+      "domestic_rate": 0.045,
+      "foreign_rate": 0.035,
+      "volatility": 0.095,
+      "maturity": 1.0,
+      "option_type": "call",
+      "notional": 1000000
+    },
+    {
+      "trade_id": "AUTO_001",
+      "product": "Equity Autocallable",
+      "underlying": "SPX",
+      "spot": 5200,
+      "autocall_barrier": 1.00,
+      "protection_barrier": 0.70,
+      "coupon_per_period": 0.025,
+      "observation_frequency": "quarterly",
+      "maturity": 1.0,
+      "notional": 100
+    }
+  ]

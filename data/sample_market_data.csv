@@ -1,0 +1,5 @@
+asset_type,underlying,spot,domestic_rate,foreign_rate,volatility,maturity
+FX,USDINR,83.25,0.065,0.052,0.075,1.0
+FX,EURUSD,1.085,0.045,0.035,0.095,1.0
+EQUITY,SPX,5200,0.045,0.000,0.180,1.0
+EQUITY,NIFTY,22500,0.065,0.000,0.160,1.0
