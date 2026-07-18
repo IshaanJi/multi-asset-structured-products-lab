@@ -54,3 +54,21 @@ This project will initially cover:
 - Streamlit dashboard
 - PDF reports
 
+
+## Implemented Modules
+
+### FX Forward
+
+The first implemented product is a basic FX forward contract using covered interest rate parity.
+
+The model supports:
+
+- Theoretical forward rate calculation
+- Present value / mark-to-market
+- Expiry payoff
+- Scenario analysis
+
+Formula:
+
+```text
+Forward = Spot × exp((domestic_rate - foreign_rate) × maturity)
